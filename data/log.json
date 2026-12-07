@@ -1,58 +1,58 @@
 {
- "last_run": "2026-12-04T14:23:23+00:00",
+ "last_run": "2026-12-07T18:35:13+00:00",
  "demo": false,
  "all_ok": true,
  "panels": {
   "korea_fx": {
    "ok": true,
-   "updated": "2026-12-04T14:23:23+00:00",
+   "updated": "2026-12-07T18:35:13+00:00",
    "warnings": [
     "BoK base rate: BOK_API_KEY not set",
-    "KRX foreign net buy: KRX: page too small for real content (status 200, 377 chars, body=\"<!DOCTYPE html>\\n<html>\\n<head>\\n<title></title>\\n</head>\\n<body>\\n<script type='text/javascript'>\\nalert('\ub85c\uadf8\uc778 \ub610\ub294 \ud68c\uc6d0\uac00\uc785\uc774 \ud544\uc694\ud569\ub2c8\ub2e4.');\\nlocation.href='/contents/MDC/COMS/client/MDCCOMS001.cmd?locale=ko_KR&redirectURL=b2h0aEZNWThrQ2s4amxkQjNPS3pLdmxteXFTdGFHRElNWlh0c2pYbU4rRnRVSml4MXpWeWwrZUpBVUlJUmlERWl1TVZJdWZNd0NwZHRpQWdjdkFQTFhjNDJmdUg2MDhoT2ZyMldYSWZkWnc9';\\n</script>\\n</body>\\n</html>\\n\"); scripts found=[]; bld candidates from those scripts={}"
+    "KRX foreign net buy: KRX: page too small for real content (status 200, 377 chars, body=\"<!DOCTYPE html>\\n<html>\\n<head>\\n<title></title>\\n</head>\\n<body>\\n<script type='text/javascript'>\\nalert('\ub85c\uadf8\uc778 \ub610\ub294 \ud68c\uc6d0\uac00\uc785\uc774 \ud544\uc694\ud569\ub2c8\ub2e4.');\\nlocation.href='/contents/MDC/COMS/client/MDCCOMS001.cmd?locale=ko_KR&redirectURL=b2h0aEZNWThrQ2s4amxkQjNPS3pLdmxteXFTdGFHRElNWlh0c2pYbU4rRnRVSml4MXpWeWwrZUpBVUlJUmlERWl1TVZJdWZNd0NwZHRpQWdjdkFQTFVIRTdDLzhxTDlDRVZ4Y245SmtTQnM9';\\n</script>\\n</body>\\n</html>\\n\"); scripts found=[]; bld candidates from those scripts={}"
    ]
   },
   "us_rates": {
    "ok": true,
-   "updated": "2026-12-04T14:23:23+00:00",
+   "updated": "2026-12-07T18:35:13+00:00",
    "warnings": []
   },
   "gold_real_yields": {
    "ok": true,
-   "updated": "2026-12-04T14:23:23+00:00",
+   "updated": "2026-12-07T18:35:13+00:00",
    "warnings": [
     "WGC demand: WGC report https://www.gold.org/goldhub/research/gold-demand-trends/gold-demand-trends-q3-2026 (quarter 2026Q3): matched only {} of ['jewellery_fabrication', 'investment', 'central_banks_and_other_institutions']; text near 'jewellery': 'he lack of a clear trend in the gold price, while jewellery demand fell 17% to 313t as gold prices remained high. Technology demand rose 3% to 85t, its highest level since Q4 2021, supported by AI-related manufacturing.\", \"datePublished\": \"2026-11-03T12:00:00+00:00\" }, { \"@type\": \"WebPage\", \"@id\": \"https://www.gold.org/goldhub/research/gold-demand-trends/gold-demand-trends-q3-2026\", \"breadcrumb\": { \"@type\": \"BreadcrumbList\", \"itemListElement\": [ '"
    ]
   },
   "frontier": {
    "ok": true,
-   "updated": "2026-12-04T14:23:23+00:00",
+   "updated": "2026-12-07T18:35:13+00:00",
    "warnings": []
   },
   "nok_oil": {
    "ok": true,
-   "updated": "2026-12-04T14:23:23+00:00",
+   "updated": "2026-12-07T18:35:13+00:00",
    "warnings": []
   },
   "uk_gilts": {
    "ok": true,
-   "updated": "2026-12-04T14:23:23+00:00",
+   "updated": "2026-12-07T18:35:13+00:00",
    "warnings": [
     "BoE 30Y gilt: 'years:' header row 3 in sheet '4. nominal spot curve' has no 30y column; maturities found: [0.5, 1.0, 1.5, 2.0, 2.5, 3.0, 3.5, 4.0, 4.5, 5.0, 5.5, 6.0, 6.5, 7.0, 7.5, 8.0, 8.5, 9.0, 9.5, 10.0, 10.5, 11.0, 11.5, 12.0, 12.5, 13.0, 13.5, 14.0, 14.5, 15.0, 15.5, 16.0, 16.5, 17.0, 17.5, 18.0, 18.5, 19.0, 19.5, 20.0, 20.5, 21.0, 21.5, 22.0, 22.5, 23.0, 23.5, 24.0, 24.5, 25.0]",
-    "DMO gilts in issue: unrecognised export format (status 200); scripts=[]; export-string candidates=[]; body '<head><title>ShieldSquare Block</title><script type=\"text/javascript\"> window.SSJSInternal = 18155; var __uzdbm_1 = \"0521533c-40fc-42f6-8a66-fc6b135bc34c\"; var __uzdbm_2 = \"ZTUzOWVhZWEtYmhiei00MTk1LWE'; export-script snippets={}",
+    "DMO gilts in issue: unrecognised export format (status 200); scripts=[]; export-string candidates=[]; body '<head><title>ShieldSquare Block</title><script type=\"text/javascript\"> window.SSJSInternal = 18155; var __uzdbm_1 = \"0430f252-4353-4acc-b4f5-df4d1d3d4dd1\"; var __uzdbm_2 = \"NDdhMThiMTMtYmhiei00MTFjLTg'; export-script snippets={}",
     "ONS central_govt_interest: CDID not configured",
     "ONS net_social_benefits: CDID not configured"
    ]
   }
  },
  "talking_points": {
-  "korea_fx": "USD/KRW moved -0.2% since the last update to 1,318, away from the 1,420 target.",
-  "us_rates": "The US 10Y yield is up 1bp to 5.07%; 2s10s sits at +21bp; Fed funds unchanged for 78 days.",
-  "gold_real_yields": "Gold rose 2.0% to $3,753 while the 10Y real yield rose 3bp to 2.91%.",
-  "frontier": "The frontier proxy fell 0.2% since the last update; 60-day correlation with UST 10Y changes is -0.55.",
-  "nok_oil": "NOK/EUR fell 0.8% while Brent fell 4.4% to $88.1; 60-day correlation is -0.04.",
-  "uk_gilts": "The 10Y gilt yield is up 8bp to 5.22%; Bank Rate 4.00%, 29 days since the last move."
+  "korea_fx": "USD/KRW moved -0.4% since the last update to 1,313, away from the 1,420 target.",
+  "us_rates": "The US 10Y yield is up 1bp to 5.08%; 2s10s sits at +22bp; Fed funds unchanged for 81 days.",
+  "gold_real_yields": "Gold rose 1.0% to $3,791 while the 10Y real yield rose 4bp to 2.95%.",
+  "frontier": "The frontier proxy rose 0.2% since the last update; 60-day correlation with UST 10Y changes is -0.52.",
+  "nok_oil": "NOK/EUR fell 0.1% while Brent rose 2.6% to $90.4; 60-day correlation is -0.10.",
+  "uk_gilts": "The 10Y gilt yield is up 2bp to 5.24%; Bank Rate 4.00%, 32 days since the last move."
  },
- "compared_with": "2026-12-03",
+ "compared_with": "2026-12-04",
  "positions": {
   "usdkrw_ndf": {
    "detail": {
@@ -64,11 +64,11 @@
     "notional": 1000000
    },
    "series": "usdkrw",
-   "current": 1317.780029296875,
-   "pnl_pct": 9.12,
-   "pnl_usd": 100335.0,
+   "current": 1312.75,
+   "pnl_pct": 9.47,
+   "pnl_usd": 104552.0,
    "notional": 1000000.0,
-   "progress_to_target_pct": 440.7
+   "progress_to_target_pct": 457.5
   },
   "duration_call": {
    "detail": {
@@ -79,23 +79,6 @@
   }
  },
  "snapshots": {
-  "2026-10-23": {
-   "usdkrw": 1325.280029296875,
-   "ust2": 4.81,
-   "ust10": 5.13,
-   "curve_2s10s": 32.00000000000003,
-   "ust30": 5.42,
-   "gold": 4035.0,
-   "real10": 2.76,
-   "gold_real_corr60": -0.2629592392700998,
-   "emb": 91.8499984741211,
-   "corr60": -0.7905665319545917,
-   "nok_eur": 0.09559452843268426,
-   "oil_brent": 110.23999786376953,
-   "nok_oil_corr60": -0.12697919548078945,
-   "gilt10": 5.3337,
-   "bank_rate": 3.75
-  },
   "2026-10-26": {
    "usdkrw": 1324.3499755859375,
    "ust2": 4.65,
@@ -588,9 +571,26 @@
    "nok_oil_corr60": -0.03830089980401708,
    "gilt10": 5.2248,
    "bank_rate": 4.0
+  },
+  "2026-12-07": {
+   "usdkrw": 1312.75,
+   "ust2": 4.86,
+   "ust10": 5.08,
+   "curve_2s10s": 21.999999999999975,
+   "ust30": 5.42,
+   "gold": 3791.39990234375,
+   "real10": 2.95,
+   "gold_real_corr60": 0.05960214849942642,
+   "emb": 89.91999816894531,
+   "corr60": -0.5197769638166698,
+   "nok_eur": 0.09296704107311565,
+   "oil_brent": 90.37999725341797,
+   "nok_oil_corr60": -0.09518494382051564,
+   "gilt10": 5.2402,
+   "bank_rate": 4.0
   }
  },
- "streak": 3,
- "last_success_date": "2026-12-04",
+ "streak": 4,
+ "last_success_date": "2026-12-07",
  "best_streak": 51
 }
